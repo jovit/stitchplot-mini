@@ -1,6 +1,6 @@
 # StitchPlot Mini V8 (Orthogonal CoreXY + Umbilical Edition) — Complete AliExpress BOM
 
-Every off-the-shelf part below matches the exact parametric **Fusion 360 V8** design (`Aida Cross-Stitch Plotter / StitchPlot_Mini_CoreXY` — **100%-orthogonal Voron CoreXY belts, rear-left filament-stiffened head umbilical, 12 As-Built Joints, 9 RigidGroups, 5 MotionLinks, 0 collisions verified!**) featuring a **4.3" IPS Capacitive Touchscreen + Raspberry Pi 4B** mounted flush on the camera arch, **tool-free snap-on electronics** (**ZERO M2 screws**!), and a **precision Ø9.6 mm snap-in C-clip pen holder** matched to standard **15 cm × Ø9.5–10.0 mm** water-soluble fabric marking pens.
+Every off-the-shelf part below matches the exact parametric **Fusion 360 V10** design (`Aida Cross-Stitch Plotter / StitchPlot_Mini_CoreXY` — **100%-orthogonal CoreXY belts, rear-left filament-stiffened head umbilical, 12 As-Built Joints, 9 RigidGroups, 5 MotionLinks, 0 collisions verified!**) featuring a **4.3" IPS Capacitive Touchscreen + Raspberry Pi 4B** mounted flush on the camera arch, **tool-free snap-on electronics** (**ZERO M2 screws**!), and a **precision Ø9.6 mm snap-in C-clip pen holder** matched to standard **15 cm × Ø9.5–10.0 mm** water-soluble fabric marking pens.
 
 | # | Category | Part Description | Qty | Exact Spec to Select on AliExpress | Est. USD | AliExpress Link |
 |---|---|---|---:|---|---:|---|

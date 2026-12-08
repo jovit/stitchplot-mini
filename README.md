@@ -17,7 +17,7 @@ Instead of building a giant aluminum CNC frame, StitchPlot Mini magnetically cla
 - **Zero-Support Bambu Lab P1S Printability:** All **25 STL parts** slice support-free across 4 standard `256 × 256 mm` plates with 45° bed/top chamfers and vertical corner fillets.
 - **Compliant Flexure Z-Tapper:** Print-in-place `0.8 mm` PETG parallel-beam leaf springs + MG90S servo cam lift (`+4.8 mm` UP, ~40 g feather-light tap DOWN) with a tool-free `Ø9.6 mm` snap-in C-clip and `04D` depth collars for 2-second repeatable color swaps.
 - **Tool-Free Snap-On Electronics (M3-Only Fasteners):** MKS DLC32 V2.1, IMX179 8 MP USB camera, MG90S servo, both `KW11-3Z` endstops, 4.3" DSI capacitive touchscreen, and vented controller pod lid all snap in with **zero M2 screws**.
-- **Voron V0.2-Style Moving Cable Routing:** Rear-left filament-stiffened servo umbilical (`04A` → `01B` rear-left anchor tower) and outer-left horizontal X-Min U-loop stay 100% clear of the belts, fabric, and overhead camera FOV.
+- **Self-Supporting Moving Cable Routing:** Rear-left filament-stiffened servo umbilical (`04A` → `01B` rear-left anchor tower) and outer-left horizontal X-Min U-loop stay 100% clear of the belts, fabric, and overhead camera FOV.
 - **Standalone + Wi-Fi Ready:** Powered by a single **12V 5A** adapter driving the MKS DLC32 V2.1 (ESP32 FluidNC) and an onboard **Raspberry Pi 4B + 4.3" DSI touchscreen** with built-in Wi-Fi for phone/web control.
 
 <p align="center">
@@ -30,7 +30,7 @@ Instead of building a giant aluminum CNC frame, StitchPlot Mini magnetically cla
 
 | Path | Description |
 |---|---|
-| [`StitchPlot_Mini_Assembly_Manual.pdf`](StitchPlot_Mini_Assembly_Manual.pdf) | **28-page Voron-style landscape build manual** with 1:1 printable screw sizing gauge, 4-plate Bambu Lab P1S guide, step-by-step callout renders (`A.1`–`H.2`), orthogonal belt map, wiring diagram, and ink wash-out safety rules. |
+| [`StitchPlot_Mini_Assembly_Manual.pdf`](StitchPlot_Mini_Assembly_Manual.pdf) | **28-page illustrated landscape build manual** with 1:1 printable screw sizing gauge, 4-plate Bambu Lab P1S guide, step-by-step callout renders (`A.1`–`H.2`), orthogonal belt map, wiring diagram, and ink wash-out safety rules. |
 | [`BOM_AliExpress.md`](BOM_AliExpress.md) | Complete **21-item AliExpress Bill of Materials** (~$175–$185 standalone with Pi 4B + 4.3" screen, or ~$105 tethered to a laptop) with exact options, links, and M3-only screw counts. |
 | [`stl/`](stl/) | All **25 ready-to-slice, zero-support V10 STL files** exported directly from Fusion 360 (verified `0` collisions across all 10 extreme kinematic poses). |
 | [`cad/`](cad/) | Full parametric CAD source: native Fusion 360 archive (`StitchPlot_Mini_CoreXY_V10.f3d`, including 12 As-Built Joints, 9 RigidGroups, and 5 MotionLinks) + universal `StitchPlot_Mini_CoreXY_V10.step`. |
